@@ -2,7 +2,7 @@ import { motion } from "motion/react";
 import Section from "./ui/Section";
 import { ArrowRight, FileText, Terminal, Code2 } from "lucide-react";
 import { Link } from "react-router-dom";
-
+import myHeroImg from "../assets/hero-image.png"; // Replace with your actual image path
 export default function Hero() {
   return (
     <Section id="home" className="min-h-screen flex items-center pt-32 md:pt-0 relative overflow-hidden">
@@ -67,12 +67,11 @@ export default function Hero() {
             <motion.div 
               animate={{ y: [0, -10, 0] }}
               transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
-              className="absolute inset-0 rounded-3xl overflow-hidden border border-[#64FFDA]/20 shadow-[0_0_40px_rgba(100,255,218,0.15)] z-20 bg-[#112240]"
+              className="absolute inset-0 rounded-3xl overflow-hidden border border-[#64FFDA]/20 z-20 bg-[#112240]"
             >
               <img 
-                src="https://picsum.photos/seed/developer/800/800?blur=1" 
-                alt="Developer" 
-                className="w-full h-full object-cover opacity-60 mix-blend-luminosity"
+                src={myHeroImg} 
+                className="w-full h-full object-cover opacity-60"
                 referrerPolicy="no-referrer"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-[#0A192F] via-[#0A192F]/40 to-transparent" />
@@ -115,7 +114,7 @@ export default function Hero() {
             </motion.div>
 
             {/* Decorative Glows */}
-            <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[120%] h-[120%] bg-[#64FFDA] rounded-full opacity-10 blur-[80px] animate-pulse z-0" />
+            <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[90%] h-[80%] bg-[#CCD6F6] rounded-full opacity-10 blur-[80px] animate-pulse z-0" />
             <div className="absolute -bottom-10 -right-10 w-40 h-40 bg-[#CCD6F6] rounded-full opacity-10 blur-[60px] animate-pulse" style={{ animationDelay: "1s" }} />
           </div>
         </motion.div>
